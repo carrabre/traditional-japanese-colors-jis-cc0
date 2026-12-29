@@ -1,0 +1,1494 @@
+{
+	"name": "Traditional Japanese colors: the 147 Japanese names of JIS Z 8102:2001",
+	"credit": "Names, readings and Munsell values: JIS Z 8102:2001. Hex: Prefectures Tea's conversion of the Munsell values with the RIT Munsell renotation data. Screen colors are approximations. Files CC0, prefecturestea.com/traditional-japanese-colors",
+	"method": "Each Munsell value of the standard was converted to CIE xyY with the Munsell renotation data (all.dat, RIT) in colour-science 0.4.6, adapted from illuminant C to D65 (Bradford), converted to sRGB and clipped to the sRGB range. Gold and silver have no Munsell value in the standard; their hex values are flat stand-ins chosen by Prefectures Tea.",
+	"license": "CC0-1.0",
+	"url": "https://www.prefecturestea.com/traditional-japanese-colors",
+	"colors": [
+		{
+			"id": "toki-iro",
+			"jisName": "とき（鴇）色",
+			"kanji": "鴇色",
+			"reading": "ときいろ",
+			"romaji": "toki-iro",
+			"munsell": "7RP 7.5/8",
+			"hex": "#F7A3B8",
+			"family": "pink"
+		},
+		{
+			"id": "tsutsuji-iro",
+			"jisName": "つつじ（躑躅）色",
+			"kanji": "躑躅色",
+			"reading": "つつじいろ",
+			"romaji": "tsutsuji-iro",
+			"munsell": "7RP 5/13",
+			"hex": "#CE487B",
+			"family": "red"
+		},
+		{
+			"id": "sakura-iro",
+			"jisName": "桜色",
+			"kanji": "桜色",
+			"reading": "さくらいろ",
+			"romaji": "sakura-iro",
+			"munsell": "10RP 9/2.5",
+			"hex": "#F5DDDF",
+			"family": "pink"
+		},
+		{
+			"id": "bara-iro",
+			"jisName": "ばら（薔薇）色",
+			"kanji": "薔薇色",
+			"reading": "ばらいろ",
+			"romaji": "bara-iro",
+			"munsell": "1R 5/13",
+			"hex": "#D34665",
+			"family": "red"
+		},
+		{
+			"id": "karakurenai",
+			"jisName": "からくれない（韓紅花）",
+			"kanji": "韓紅花",
+			"reading": "からくれない",
+			"romaji": "karakurenai",
+			"munsell": "1.5R 5.5/13",
+			"hex": "#E2556E",
+			"family": "red"
+		},
+		{
+			"id": "sango-iro",
+			"jisName": "さんご（珊瑚）色",
+			"kanji": "珊瑚色",
+			"reading": "さんごいろ",
+			"romaji": "sango-iro",
+			"munsell": "2.5R 7/11",
+			"hex": "#FF8990",
+			"family": "pink",
+			"outOfGamut": true
+		},
+		{
+			"id": "kobai-iro",
+			"jisName": "紅梅色",
+			"kanji": "紅梅色",
+			"reading": "こうばいいろ",
+			"romaji": "kōbai-iro",
+			"munsell": "2.5R 6.5/7.5",
+			"hex": "#DB8A8D",
+			"family": "pink"
+		},
+		{
+			"id": "momo-iro",
+			"jisName": "桃色",
+			"kanji": "桃色",
+			"reading": "ももいろ",
+			"romaji": "momo-iro",
+			"munsell": "2.5R 6.5/8",
+			"hex": "#DF888C",
+			"family": "pink"
+		},
+		{
+			"id": "beni-iro",
+			"jisName": "紅色",
+			"kanji": "紅色",
+			"reading": "べにいろ",
+			"romaji": "beni-iro",
+			"munsell": "3R 4/14",
+			"hex": "#BB1643",
+			"family": "red"
+		},
+		{
+			"id": "beniaka",
+			"jisName": "紅赤",
+			"kanji": "紅赤",
+			"reading": "べにあか",
+			"romaji": "beniaka",
+			"munsell": "3.5R 4/13",
+			"hex": "#B62441",
+			"family": "red"
+		},
+		{
+			"id": "enji",
+			"jisName": "えんじ（臙脂）",
+			"kanji": "臙脂",
+			"reading": "えんじ",
+			"romaji": "enji",
+			"munsell": "4R 4/11",
+			"hex": "#AB3542",
+			"family": "red"
+		},
+		{
+			"id": "suo",
+			"jisName": "蘇芳",
+			"kanji": "蘇芳",
+			"reading": "すおう",
+			"romaji": "suō",
+			"munsell": "4R 4/7",
+			"hex": "#95494C",
+			"family": "red"
+		},
+		{
+			"id": "akane-iro",
+			"jisName": "茜色",
+			"kanji": "茜色",
+			"reading": "あかねいろ",
+			"romaji": "akane-iro",
+			"munsell": "4R 3.5/11",
+			"hex": "#9F2038",
+			"family": "red"
+		},
+		{
+			"id": "aka",
+			"jisName": "赤",
+			"kanji": "赤",
+			"reading": "あか",
+			"romaji": "aka",
+			"munsell": "5R 4/14",
+			"hex": "#BC1A33",
+			"family": "red"
+		},
+		{
+			"id": "shu-iro",
+			"jisName": "朱色",
+			"kanji": "朱色",
+			"reading": "しゅいろ",
+			"romaji": "shu-iro",
+			"munsell": "6R 5.5/14",
+			"hex": "#EA504E",
+			"family": "red"
+		},
+		{
+			"id": "benikaba-iro",
+			"jisName": "紅樺色",
+			"kanji": "紅樺色",
+			"reading": "べにかばいろ",
+			"romaji": "benikaba-iro",
+			"munsell": "6R 4/8.5",
+			"hex": "#9E4340",
+			"family": "red"
+		},
+		{
+			"id": "benihi",
+			"jisName": "紅緋",
+			"kanji": "紅緋",
+			"reading": "べにひ",
+			"romaji": "benihi",
+			"munsell": "6.8R 5.5/14",
+			"hex": "#EA5147",
+			"family": "red"
+		},
+		{
+			"id": "entan-iro",
+			"jisName": "鉛丹色",
+			"kanji": "鉛丹色",
+			"reading": "えんたんいろ",
+			"romaji": "entan-iro",
+			"munsell": "7.5R 5/12",
+			"hex": "#CF4E40",
+			"family": "red"
+		},
+		{
+			"id": "beniebicha",
+			"jisName": "紅海老茶",
+			"kanji": "紅海老茶",
+			"reading": "べにえびちゃ",
+			"romaji": "beniebicha",
+			"munsell": "7.5R 3/5",
+			"hex": "#6F3733",
+			"family": "brown"
+		},
+		{
+			"id": "tobi-iro",
+			"jisName": "とび（鳶）色",
+			"kanji": "鳶色",
+			"reading": "とびいろ",
+			"romaji": "tobi-iro",
+			"munsell": "7.5R 3.5/5",
+			"hex": "#7D443E",
+			"family": "brown"
+		},
+		{
+			"id": "azuki-iro",
+			"jisName": "小豆色",
+			"kanji": "小豆色",
+			"reading": "あずきいろ",
+			"romaji": "azuki-iro",
+			"munsell": "8R 4.5/4.5",
+			"hex": "#935F58",
+			"family": "brown"
+		},
+		{
+			"id": "bengara-iro",
+			"jisName": "弁柄色",
+			"kanji": "弁柄色",
+			"reading": "べんがらいろ",
+			"romaji": "bengara-iro",
+			"munsell": "8R 3.5/7",
+			"hex": "#883C34",
+			"family": "brown"
+		},
+		{
+			"id": "ebicha",
+			"jisName": "海老茶",
+			"kanji": "海老茶",
+			"reading": "えびちゃ",
+			"romaji": "ebicha",
+			"munsell": "8R 3/4.5",
+			"hex": "#6C3934",
+			"family": "brown"
+		},
+		{
+			"id": "kinaka",
+			"jisName": "金赤",
+			"kanji": "金赤",
+			"reading": "きんあか",
+			"romaji": "kin'aka",
+			"munsell": "9R 5.5/14",
+			"hex": "#E75630",
+			"family": "red"
+		},
+		{
+			"id": "akacha",
+			"jisName": "赤茶",
+			"kanji": "赤茶",
+			"reading": "あかちゃ",
+			"romaji": "akacha",
+			"munsell": "9R 4.5/9",
+			"hex": "#AF503B",
+			"family": "brown"
+		},
+		{
+			"id": "akasabi-iro",
+			"jisName": "赤錆色",
+			"kanji": "赤錆色",
+			"reading": "あかさびいろ",
+			"romaji": "akasabi-iro",
+			"munsell": "9R 3.5/8.5",
+			"hex": "#903629",
+			"family": "brown"
+		},
+		{
+			"id": "oni",
+			"jisName": "黄丹",
+			"kanji": "黄丹",
+			"reading": "おうに",
+			"romaji": "ōni",
+			"munsell": "10R 6/12",
+			"hex": "#E96F42",
+			"family": "red"
+		},
+		{
+			"id": "akadaidai",
+			"jisName": "赤橙",
+			"kanji": "赤橙",
+			"reading": "あかだいだい",
+			"romaji": "akadaidai",
+			"munsell": "10R 5.5/14",
+			"hex": "#E55921",
+			"family": "red"
+		},
+		{
+			"id": "kaki-iro",
+			"jisName": "柿色",
+			"kanji": "柿色",
+			"reading": "かきいろ",
+			"romaji": "kaki-iro",
+			"munsell": "10R 5.5/12",
+			"hex": "#DC6134",
+			"family": "red"
+		},
+		{
+			"id": "nikkei-iro",
+			"jisName": "肉桂色",
+			"kanji": "肉桂色",
+			"reading": "にっけいいろ",
+			"romaji": "nikkei-iro",
+			"munsell": "10R 5.5/6",
+			"hex": "#B77662",
+			"family": "red"
+		},
+		{
+			"id": "kaba-iro",
+			"jisName": "樺色",
+			"kanji": "樺色",
+			"reading": "かばいろ",
+			"romaji": "kaba-iro",
+			"munsell": "10R 4.5/11",
+			"hex": "#B94926",
+			"family": "red"
+		},
+		{
+			"id": "renga-iro",
+			"jisName": "れんが（煉瓦）色",
+			"kanji": "煉瓦色",
+			"reading": "れんがいろ",
+			"romaji": "renga-iro",
+			"munsell": "10R 4/7",
+			"hex": "#944B38",
+			"family": "brown"
+		},
+		{
+			"id": "sabi-iro",
+			"jisName": "錆色",
+			"kanji": "錆色",
+			"reading": "さびいろ",
+			"romaji": "sabi-iro",
+			"munsell": "10R 3/3.5",
+			"hex": "#653D36",
+			"family": "brown"
+		},
+		{
+			"id": "hiwada-iro",
+			"jisName": "桧皮色",
+			"kanji": "桧皮色",
+			"reading": "ひわだいろ",
+			"romaji": "hiwada-iro",
+			"munsell": "1YR 4.3/4",
+			"hex": "#8A5D4F",
+			"family": "brown"
+		},
+		{
+			"id": "kuri-iro",
+			"jisName": "栗色",
+			"kanji": "栗色",
+			"reading": "くりいろ",
+			"romaji": "kuri-iro",
+			"munsell": "2YR 3.5/4",
+			"hex": "#74493A",
+			"family": "brown"
+		},
+		{
+			"id": "kiaka",
+			"jisName": "黄赤",
+			"kanji": "黄赤",
+			"reading": "きあか",
+			"romaji": "kiaka",
+			"munsell": "2.5YR 5.5/13",
+			"hex": "#D8650F",
+			"family": "orange"
+		},
+		{
+			"id": "taisha",
+			"jisName": "たいしゃ（代赭）",
+			"kanji": "代赭",
+			"reading": "たいしゃ",
+			"romaji": "taisha",
+			"munsell": "2.5YR 5/8.5",
+			"hex": "#B66439",
+			"family": "orange"
+		},
+		{
+			"id": "rakuda-iro",
+			"jisName": "らくだ（駱駝）色",
+			"kanji": "駱駝色",
+			"reading": "らくだいろ",
+			"romaji": "rakuda-iro",
+			"munsell": "4YR 5.5/6",
+			"hex": "#B47955",
+			"family": "brown"
+		},
+		{
+			"id": "kicha",
+			"jisName": "黄茶",
+			"kanji": "黄茶",
+			"reading": "きちゃ",
+			"romaji": "kicha",
+			"munsell": "4YR 5/9",
+			"hex": "#B5652D",
+			"family": "orange"
+		},
+		{
+			"id": "hada-iro",
+			"jisName": "肌色",
+			"kanji": "肌色",
+			"reading": "はだいろ",
+			"romaji": "hada-iro",
+			"munsell": "5YR 8/5",
+			"hex": "#F0BE99",
+			"family": "orange"
+		},
+		{
+			"id": "daidai-iro",
+			"jisName": "橙色",
+			"kanji": "橙色",
+			"reading": "だいだいいろ",
+			"romaji": "daidai-iro",
+			"munsell": "5YR 6.5/13",
+			"hex": "#EE8612",
+			"family": "orange"
+		},
+		{
+			"id": "haicha",
+			"jisName": "灰茶",
+			"kanji": "灰茶",
+			"reading": "はいちゃ",
+			"romaji": "haicha",
+			"munsell": "5YR 4.5/3",
+			"hex": "#866654",
+			"family": "brown"
+		},
+		{
+			"id": "cha-iro",
+			"jisName": "茶色",
+			"kanji": "茶色",
+			"reading": "ちゃいろ",
+			"romaji": "cha-iro",
+			"munsell": "5YR 3.5/4",
+			"hex": "#714B34",
+			"family": "brown"
+		},
+		{
+			"id": "kogecha",
+			"jisName": "焦茶",
+			"kanji": "焦茶",
+			"reading": "こげちゃ",
+			"romaji": "kogecha",
+			"munsell": "5YR 3/2",
+			"hex": "#584338",
+			"family": "brown"
+		},
+		{
+			"id": "koji-iro",
+			"jisName": "こうじ（柑子）色",
+			"kanji": "柑子色",
+			"reading": "こうじいろ",
+			"romaji": "kōji-iro",
+			"munsell": "5.5YR 7.5/9",
+			"hex": "#F9A963",
+			"family": "orange"
+		},
+		{
+			"id": "anzu-iro",
+			"jisName": "杏色",
+			"kanji": "杏色",
+			"reading": "あんずいろ",
+			"romaji": "anzu-iro",
+			"munsell": "6YR 7/6",
+			"hex": "#DAA274",
+			"family": "orange"
+		},
+		{
+			"id": "mikan-iro",
+			"jisName": "蜜柑色",
+			"kanji": "蜜柑色",
+			"reading": "みかんいろ",
+			"romaji": "mikan-iro",
+			"munsell": "6YR 6.5/13",
+			"hex": "#EA8900",
+			"family": "orange",
+			"outOfGamut": true
+		},
+		{
+			"id": "kasshoku",
+			"jisName": "褐色",
+			"kanji": "褐色",
+			"reading": "かっしょく",
+			"romaji": "kasshoku",
+			"munsell": "6YR 3/7",
+			"hex": "#6E3A09",
+			"family": "brown"
+		},
+		{
+			"id": "tsuchi-iro",
+			"jisName": "土色",
+			"kanji": "土色",
+			"reading": "つちいろ",
+			"romaji": "tsuchi-iro",
+			"munsell": "7.5YR 5/7",
+			"hex": "#A56E34",
+			"family": "orange"
+		},
+		{
+			"id": "komugi-iro",
+			"jisName": "小麦色",
+			"kanji": "小麦色",
+			"reading": "こむぎいろ",
+			"romaji": "komugi-iro",
+			"munsell": "8YR 7/6",
+			"hex": "#D6A46E",
+			"family": "orange"
+		},
+		{
+			"id": "kohaku-iro",
+			"jisName": "こはく（琥珀）色",
+			"kanji": "琥珀色",
+			"reading": "こはくいろ",
+			"romaji": "kohaku-iro",
+			"munsell": "8YR 5.5/6.5",
+			"hex": "#B07C44",
+			"family": "orange"
+		},
+		{
+			"id": "kincha",
+			"jisName": "金茶",
+			"kanji": "金茶",
+			"reading": "きんちゃ",
+			"romaji": "kincha",
+			"munsell": "9YR 5.5/10",
+			"hex": "#B87905",
+			"family": "orange"
+		},
+		{
+			"id": "tamago-iro",
+			"jisName": "卵色",
+			"kanji": "卵色",
+			"reading": "たまごいろ",
+			"romaji": "tamago-iro",
+			"munsell": "10YR 8/7.5",
+			"hex": "#F3C06E",
+			"family": "orange"
+		},
+		{
+			"id": "yamabuki-iro",
+			"jisName": "山吹色",
+			"kanji": "山吹色",
+			"reading": "やまぶきいろ",
+			"romaji": "yamabuki-iro",
+			"munsell": "10YR 7.5/13",
+			"hex": "#F7AD00",
+			"family": "orange",
+			"outOfGamut": true
+		},
+		{
+			"id": "odo-iro",
+			"jisName": "黄土色",
+			"kanji": "黄土色",
+			"reading": "おうどいろ",
+			"romaji": "ōdo-iro",
+			"munsell": "10YR 6/7.5",
+			"hex": "#BC8B3E",
+			"family": "orange"
+		},
+		{
+			"id": "kuchiba-iro",
+			"jisName": "朽葉色",
+			"kanji": "朽葉色",
+			"reading": "くちばいろ",
+			"romaji": "kuchiba-iro",
+			"munsell": "10YR 5/2",
+			"hex": "#877764",
+			"family": "brown"
+		},
+		{
+			"id": "himawari-iro",
+			"jisName": "ひまわり（向日葵）色",
+			"kanji": "向日葵色",
+			"reading": "ひまわりいろ",
+			"romaji": "himawari-iro",
+			"munsell": "2Y 8/14",
+			"hex": "#FEBE00",
+			"family": "yellow",
+			"outOfGamut": true
+		},
+		{
+			"id": "ukon-iro",
+			"jisName": "うこん（鬱金）色",
+			"kanji": "鬱金色",
+			"reading": "うこんいろ",
+			"romaji": "ukon-iro",
+			"munsell": "2Y 7.5/12",
+			"hex": "#ECB200",
+			"family": "yellow",
+			"outOfGamut": true
+		},
+		{
+			"id": "suna-iro",
+			"jisName": "砂色",
+			"kanji": "砂色",
+			"reading": "すないろ",
+			"romaji": "suna-iro",
+			"munsell": "2.5Y 7.5/2",
+			"hex": "#C6BAA0",
+			"family": "yellow"
+		},
+		{
+			"id": "karashi-iro",
+			"jisName": "芥子色",
+			"kanji": "芥子色",
+			"reading": "からしいろ",
+			"romaji": "karashi-iro",
+			"munsell": "3Y 7/6",
+			"hex": "#C9AA62",
+			"family": "yellow"
+		},
+		{
+			"id": "ki-iro",
+			"jisName": "黄色",
+			"kanji": "黄色",
+			"reading": "きいろ",
+			"romaji": "ki-iro",
+			"munsell": "5Y 8/14",
+			"hex": "#ECC600",
+			"family": "yellow",
+			"outOfGamut": true
+		},
+		{
+			"id": "tanpopo-iro",
+			"jisName": "たんぽぽ（蒲公英）色",
+			"kanji": "蒲公英色",
+			"reading": "たんぽぽいろ",
+			"romaji": "tanpopo-iro",
+			"munsell": "5Y 8/14",
+			"hex": "#ECC600",
+			"family": "yellow",
+			"outOfGamut": true
+		},
+		{
+			"id": "uguisucha",
+			"jisName": "鶯茶",
+			"kanji": "鶯茶",
+			"reading": "うぐいすちゃ",
+			"romaji": "uguisucha",
+			"munsell": "5Y 4/3.5",
+			"hex": "#6D5F37",
+			"family": "brown"
+		},
+		{
+			"id": "chuki",
+			"jisName": "中黄",
+			"kanji": "中黄",
+			"reading": "ちゅうき",
+			"romaji": "chūki",
+			"munsell": "7Y 8.5/11",
+			"hex": "#EDD729",
+			"family": "yellow"
+		},
+		{
+			"id": "kariyasu-iro",
+			"jisName": "刈安色",
+			"kanji": "刈安色",
+			"reading": "かりやすいろ",
+			"romaji": "kariyasu-iro",
+			"munsell": "7Y 8.5/7",
+			"hex": "#E7D771",
+			"family": "yellow"
+		},
+		{
+			"id": "kihada-iro",
+			"jisName": "きはだ（黄檗）色",
+			"kanji": "黄檗色",
+			"reading": "きはだいろ",
+			"romaji": "kihada-iro",
+			"munsell": "9Y 8/8",
+			"hex": "#D5CC56",
+			"family": "yellow"
+		},
+		{
+			"id": "miru-iro",
+			"jisName": "みる（海松）色",
+			"kanji": "海松色",
+			"reading": "みるいろ",
+			"romaji": "miru-iro",
+			"munsell": "9.5Y 4.5/2.5",
+			"hex": "#716E4F",
+			"family": "green"
+		},
+		{
+			"id": "hiwa-iro",
+			"jisName": "ひわ（鶸）色",
+			"kanji": "鶸色",
+			"reading": "ひわいろ",
+			"romaji": "hiwa-iro",
+			"munsell": "1GY 7.5/8",
+			"hex": "#C0C14C",
+			"family": "green"
+		},
+		{
+			"id": "uguisu-iro",
+			"jisName": "鶯色",
+			"kanji": "鶯色",
+			"reading": "うぐいすいろ",
+			"romaji": "uguisu-iro",
+			"munsell": "1GY 4.5/3.5",
+			"hex": "#6E7043",
+			"family": "green"
+		},
+		{
+			"id": "matcha-iro",
+			"jisName": "抹茶色",
+			"kanji": "抹茶色",
+			"reading": "まっちゃいろ",
+			"romaji": "matcha-iro",
+			"munsell": "2GY 7.5/4",
+			"hex": "#BBBF85",
+			"family": "green"
+		},
+		{
+			"id": "kimidori",
+			"jisName": "黄緑",
+			"kanji": "黄緑",
+			"reading": "きみどり",
+			"romaji": "kimidori",
+			"munsell": "2.5GY 7.5/11",
+			"hex": "#B7C400",
+			"family": "green",
+			"outOfGamut": true
+		},
+		{
+			"id": "koke-iro",
+			"jisName": "苔色",
+			"kanji": "苔色",
+			"reading": "こけいろ",
+			"romaji": "koke-iro",
+			"munsell": "2.5GY 5/5",
+			"hex": "#777F3F",
+			"family": "green"
+		},
+		{
+			"id": "wakakusa-iro",
+			"jisName": "若草色",
+			"kanji": "若草色",
+			"reading": "わかくさいろ",
+			"romaji": "wakakusa-iro",
+			"munsell": "3GY 7/10",
+			"hex": "#A7B717",
+			"family": "green"
+		},
+		{
+			"id": "moegi",
+			"jisName": "萌黄",
+			"kanji": "萌黄",
+			"reading": "もえぎ",
+			"romaji": "moegi",
+			"munsell": "4GY 6.5/9",
+			"hex": "#94AB29",
+			"family": "green"
+		},
+		{
+			"id": "kusa-iro",
+			"jisName": "草色",
+			"kanji": "草色",
+			"reading": "くさいろ",
+			"romaji": "kusa-iro",
+			"munsell": "5GY 5/5",
+			"hex": "#6F8045",
+			"family": "green"
+		},
+		{
+			"id": "wakaba-iro",
+			"jisName": "若葉色",
+			"kanji": "若葉色",
+			"reading": "わかばいろ",
+			"romaji": "wakaba-iro",
+			"munsell": "7GY 7.5/4.5",
+			"hex": "#A8C48B",
+			"family": "green"
+		},
+		{
+			"id": "matsuba-iro",
+			"jisName": "松葉色",
+			"kanji": "松葉色",
+			"reading": "まつばいろ",
+			"romaji": "matsuba-iro",
+			"munsell": "7.5GY 5/4",
+			"hex": "#688158",
+			"family": "green"
+		},
+		{
+			"id": "byakuroku",
+			"jisName": "白緑",
+			"kanji": "白緑",
+			"reading": "びゃくろく",
+			"romaji": "byakuroku",
+			"munsell": "2.5G 8.5/2.5",
+			"hex": "#BDDEC4",
+			"family": "green"
+		},
+		{
+			"id": "midori",
+			"jisName": "緑",
+			"kanji": "緑",
+			"reading": "みどり",
+			"romaji": "midori",
+			"munsell": "2.5G 6.5/10",
+			"hex": "#2EB76E",
+			"family": "green"
+		},
+		{
+			"id": "tokiwa-iro",
+			"jisName": "常磐色",
+			"kanji": "常磐色",
+			"reading": "ときわいろ",
+			"romaji": "tokiwa-iro",
+			"munsell": "3G 4.5/7",
+			"hex": "#1D7C50",
+			"family": "green"
+		},
+		{
+			"id": "ryokusho-iro",
+			"jisName": "緑青色",
+			"kanji": "緑青色",
+			"reading": "りょくしょういろ",
+			"romaji": "ryokushō-iro",
+			"munsell": "4G 5/4",
+			"hex": "#56836A",
+			"family": "green"
+		},
+		{
+			"id": "chitosemidori",
+			"jisName": "千歳緑",
+			"kanji": "千歳緑",
+			"reading": "ちとせみどり",
+			"romaji": "chitosemidori",
+			"munsell": "4G 4/3.5",
+			"hex": "#426854",
+			"family": "green"
+		},
+		{
+			"id": "fukamidori",
+			"jisName": "深緑",
+			"kanji": "深緑",
+			"reading": "ふかみどり",
+			"romaji": "fukamidori",
+			"munsell": "5G 3/7",
+			"hex": "#005438",
+			"family": "green",
+			"outOfGamut": true
+		},
+		{
+			"id": "moegi-iro",
+			"jisName": "もえぎ（萌葱）色",
+			"kanji": "萌葱色",
+			"reading": "もえぎいろ",
+			"romaji": "moegi-iro",
+			"munsell": "5.5G 3/5",
+			"hex": "#12523C",
+			"family": "green"
+		},
+		{
+			"id": "wakatake-iro",
+			"jisName": "若竹色",
+			"kanji": "若竹色",
+			"reading": "わかたけいろ",
+			"romaji": "wakatake-iro",
+			"munsell": "6G 6/7.5",
+			"hex": "#39A57E",
+			"family": "green"
+		},
+		{
+			"id": "seiji-iro",
+			"jisName": "青磁色",
+			"kanji": "青磁色",
+			"reading": "せいじいろ",
+			"romaji": "seiji-iro",
+			"munsell": "7.5G 6.5/4",
+			"hex": "#75AC96",
+			"family": "green"
+		},
+		{
+			"id": "aotake-iro",
+			"jisName": "青竹色",
+			"kanji": "青竹色",
+			"reading": "あおたけいろ",
+			"romaji": "aotake-iro",
+			"munsell": "2.5BG 6.5/4",
+			"hex": "#71AC9E",
+			"family": "blue"
+		},
+		{
+			"id": "tetsu-iro",
+			"jisName": "鉄色",
+			"kanji": "鉄色",
+			"reading": "てついろ",
+			"romaji": "tetsu-iro",
+			"munsell": "2.5BG 2.5/2.5",
+			"hex": "#26413D",
+			"family": "blue"
+		},
+		{
+			"id": "aomidori",
+			"jisName": "青緑",
+			"kanji": "青緑",
+			"reading": "あおみどり",
+			"romaji": "aomidori",
+			"munsell": "7.5BG 5/12",
+			"hex": "#009297",
+			"family": "blue",
+			"outOfGamut": true
+		},
+		{
+			"id": "sabiasagi",
+			"jisName": "錆浅葱",
+			"kanji": "錆浅葱",
+			"reading": "さびあさぎ",
+			"romaji": "sabiasagi",
+			"munsell": "10BG 5.5/3",
+			"hex": "#658D91",
+			"family": "blue"
+		},
+		{
+			"id": "mizuasagi",
+			"jisName": "水浅葱",
+			"kanji": "水浅葱",
+			"reading": "みずあさぎ",
+			"romaji": "mizuasagi",
+			"munsell": "1.5B 6/3",
+			"hex": "#729A9F",
+			"family": "blue"
+		},
+		{
+			"id": "shinbashi-iro",
+			"jisName": "新橋色",
+			"kanji": "新橋色",
+			"reading": "しんばしいろ",
+			"romaji": "shinbashi-iro",
+			"munsell": "2.5B 6.5/5.5",
+			"hex": "#5AACB8",
+			"family": "blue"
+		},
+		{
+			"id": "asagi-iro",
+			"jisName": "浅葱色",
+			"kanji": "浅葱色",
+			"reading": "あさぎいろ",
+			"romaji": "asagi-iro",
+			"munsell": "2.5B 5/8",
+			"hex": "#00889E",
+			"family": "blue",
+			"outOfGamut": true
+		},
+		{
+			"id": "byakugun",
+			"jisName": "白群",
+			"kanji": "白群",
+			"reading": "びゃくぐん",
+			"romaji": "byakugun",
+			"munsell": "3B 7/4.5",
+			"hex": "#7AB7C1",
+			"family": "blue"
+		},
+		{
+			"id": "nando-iro",
+			"jisName": "納戸色",
+			"kanji": "納戸色",
+			"reading": "なんどいろ",
+			"romaji": "nando-iro",
+			"munsell": "4B 4/6",
+			"hex": "#006A7F",
+			"family": "blue",
+			"outOfGamut": true
+		},
+		{
+			"id": "kamenozoki",
+			"jisName": "かめのぞき（甕覗き）",
+			"kanji": "甕覗き",
+			"reading": "かめのぞき",
+			"romaji": "kamenozoki",
+			"munsell": "4.5B 7/4",
+			"hex": "#83B6C1",
+			"family": "blue"
+		},
+		{
+			"id": "mizu-iro",
+			"jisName": "水色",
+			"kanji": "水色",
+			"reading": "みずいろ",
+			"romaji": "mizu-iro",
+			"munsell": "6B 8/4",
+			"hex": "#9FD0DE",
+			"family": "blue"
+		},
+		{
+			"id": "ainezu",
+			"jisName": "藍鼠",
+			"kanji": "藍鼠",
+			"reading": "あいねず",
+			"romaji": "ainezu",
+			"munsell": "7.5B 4.5/2.5",
+			"hex": "#58707B",
+			"family": "blue"
+		},
+		{
+			"id": "sora-iro",
+			"jisName": "空色",
+			"kanji": "空色",
+			"reading": "そらいろ",
+			"romaji": "sora-iro",
+			"munsell": "9B 7.5/5.5",
+			"hex": "#89C3DD",
+			"family": "blue"
+		},
+		{
+			"id": "ao",
+			"jisName": "青",
+			"kanji": "青",
+			"reading": "あお",
+			"romaji": "ao",
+			"munsell": "10B 4/14",
+			"hex": "#006DBA",
+			"family": "blue",
+			"outOfGamut": true
+		},
+		{
+			"id": "ai-iro",
+			"jisName": "藍色",
+			"kanji": "藍色",
+			"reading": "あいいろ",
+			"romaji": "ai-iro",
+			"munsell": "2PB 3/5",
+			"hex": "#234B6A",
+			"family": "blue"
+		},
+		{
+			"id": "koiai",
+			"jisName": "濃藍",
+			"kanji": "濃藍",
+			"reading": "こいあい",
+			"romaji": "koiai",
+			"munsell": "2PB 2/3.5",
+			"hex": "#1D3347",
+			"family": "blue"
+		},
+		{
+			"id": "wasurenagusa-iro",
+			"jisName": "勿忘草色",
+			"kanji": "勿忘草色",
+			"reading": "わすれなぐさいろ",
+			"romaji": "wasurenagusa-iro",
+			"munsell": "3PB 7/6",
+			"hex": "#8BB1D5",
+			"family": "blue"
+		},
+		{
+			"id": "tsuyukusa-iro",
+			"jisName": "露草色",
+			"kanji": "露草色",
+			"reading": "つゆくさいろ",
+			"romaji": "tsuyukusa-iro",
+			"munsell": "3PB 5/11",
+			"hex": "#027FC4",
+			"family": "blue"
+		},
+		{
+			"id": "hanada-iro",
+			"jisName": "はなだ（縹）色",
+			"kanji": "縹色",
+			"reading": "はなだいろ",
+			"romaji": "hanada-iro",
+			"munsell": "3PB 4/7.5",
+			"hex": "#2C6492",
+			"family": "blue"
+		},
+		{
+			"id": "konjo",
+			"jisName": "紺青",
+			"kanji": "紺青",
+			"reading": "こんじょう",
+			"romaji": "konjō",
+			"munsell": "5PB 3/4",
+			"hex": "#374864",
+			"family": "blue"
+		},
+		{
+			"id": "ruri-iro",
+			"jisName": "るり（瑠璃）色",
+			"kanji": "瑠璃色",
+			"reading": "るりいろ",
+			"romaji": "ruri-iro",
+			"munsell": "6PB 3.5/11",
+			"hex": "#1F519E",
+			"family": "blue"
+		},
+		{
+			"id": "rurikon",
+			"jisName": "るり（瑠璃）紺",
+			"kanji": "瑠璃紺",
+			"reading": "るりこん",
+			"romaji": "rurikon",
+			"munsell": "6PB 3/8",
+			"hex": "#28467E",
+			"family": "blue"
+		},
+		{
+			"id": "kon-iro",
+			"jisName": "紺色",
+			"kanji": "紺色",
+			"reading": "こんいろ",
+			"romaji": "kon-iro",
+			"munsell": "6PB 2.5/4",
+			"hex": "#303B58",
+			"family": "blue"
+		},
+		{
+			"id": "kakitsubata-iro",
+			"jisName": "かきつばた（杜若）色",
+			"kanji": "杜若色",
+			"reading": "かきつばたいろ",
+			"romaji": "kakitsubata-iro",
+			"munsell": "7PB 4/10",
+			"hex": "#465CA3",
+			"family": "blue"
+		},
+		{
+			"id": "kachi-iro",
+			"jisName": "勝色",
+			"kanji": "勝色",
+			"reading": "かちいろ",
+			"romaji": "kachi-iro",
+			"munsell": "7PB 2.5/3",
+			"hex": "#363B51",
+			"family": "blue"
+		},
+		{
+			"id": "gunjo-iro",
+			"jisName": "群青色",
+			"kanji": "群青色",
+			"reading": "ぐんじょういろ",
+			"romaji": "gunjō-iro",
+			"munsell": "7.5PB 3.5/11",
+			"hex": "#3F4C9D",
+			"family": "blue"
+		},
+		{
+			"id": "tetsukon",
+			"jisName": "鉄紺",
+			"kanji": "鉄紺",
+			"reading": "てつこん",
+			"romaji": "tetsukon",
+			"munsell": "7.5PB 1.5/2",
+			"hex": "#242536",
+			"family": "blue"
+		},
+		{
+			"id": "fujinando",
+			"jisName": "藤納戸",
+			"kanji": "藤納戸",
+			"reading": "ふじなんど",
+			"romaji": "fujinando",
+			"munsell": "9PB 4.5/7.5",
+			"hex": "#69679E",
+			"family": "purple"
+		},
+		{
+			"id": "kikyo-iro",
+			"jisName": "ききょう（桔梗）色",
+			"kanji": "桔梗色",
+			"reading": "ききょういろ",
+			"romaji": "kikyō-iro",
+			"munsell": "9PB 3.5/13",
+			"hex": "#5144A6",
+			"family": "purple"
+		},
+		{
+			"id": "konai",
+			"jisName": "紺藍",
+			"kanji": "紺藍",
+			"reading": "こんあい",
+			"romaji": "kon'ai",
+			"munsell": "9PB 2.5/9.5",
+			"hex": "#3C3077",
+			"family": "purple"
+		},
+		{
+			"id": "fuji-iro",
+			"jisName": "藤色",
+			"kanji": "藤色",
+			"reading": "ふじいろ",
+			"romaji": "fuji-iro",
+			"munsell": "10PB 6.5/6.5",
+			"hex": "#9F9BCA",
+			"family": "purple"
+		},
+		{
+			"id": "fujimurasaki",
+			"jisName": "藤紫",
+			"kanji": "藤紫",
+			"reading": "ふじむらさき",
+			"romaji": "fujimurasaki",
+			"munsell": "0.5P 6/9",
+			"hex": "#968BCC",
+			"family": "purple"
+		},
+		{
+			"id": "aomurasaki",
+			"jisName": "青紫",
+			"kanji": "青紫",
+			"reading": "あおむらさき",
+			"romaji": "aomurasaki",
+			"munsell": "2.5P 4/14",
+			"hex": "#7B46AB",
+			"family": "purple"
+		},
+		{
+			"id": "sumire-iro",
+			"jisName": "菫色",
+			"kanji": "菫色",
+			"reading": "すみれいろ",
+			"romaji": "sumire-iro",
+			"munsell": "2.5P 4/11",
+			"hex": "#744E9D",
+			"family": "purple"
+		},
+		{
+			"id": "hatoba-iro",
+			"jisName": "鳩羽色",
+			"kanji": "鳩羽色",
+			"reading": "はとばいろ",
+			"romaji": "hatoba-iro",
+			"munsell": "2.5P 4/3.5",
+			"hex": "#665B76",
+			"family": "purple"
+		},
+		{
+			"id": "shobu-iro",
+			"jisName": "しょうぶ（菖蒲）色",
+			"kanji": "菖蒲色",
+			"reading": "しょうぶいろ",
+			"romaji": "shōbu-iro",
+			"munsell": "3P 4/11",
+			"hex": "#774D9B",
+			"family": "purple"
+		},
+		{
+			"id": "edomurasaki",
+			"jisName": "江戸紫",
+			"kanji": "江戸紫",
+			"reading": "えどむらさき",
+			"romaji": "edomurasaki",
+			"munsell": "3P 3.5/7",
+			"hex": "#63487C",
+			"family": "purple"
+		},
+		{
+			"id": "murasaki",
+			"jisName": "紫",
+			"kanji": "紫",
+			"reading": "むらさき",
+			"romaji": "murasaki",
+			"munsell": "7.5P 5/12",
+			"hex": "#A85DAC",
+			"family": "purple"
+		},
+		{
+			"id": "kodaimurasaki",
+			"jisName": "古代紫",
+			"kanji": "古代紫",
+			"reading": "こだいむらさき",
+			"romaji": "kodaimurasaki",
+			"munsell": "7.5P 4/6",
+			"hex": "#78537B",
+			"family": "purple"
+		},
+		{
+			"id": "nasukon",
+			"jisName": "なす（茄子）紺",
+			"kanji": "茄子紺",
+			"reading": "なすこん",
+			"romaji": "nasukon",
+			"munsell": "7.5P 2.5/2.5",
+			"hex": "#473649",
+			"family": "purple"
+		},
+		{
+			"id": "shikon",
+			"jisName": "紫紺",
+			"kanji": "紫紺",
+			"reading": "しこん",
+			"romaji": "shikon",
+			"munsell": "8P 2/4",
+			"hex": "#402842",
+			"family": "purple"
+		},
+		{
+			"id": "ayame-iro",
+			"jisName": "あやめ（菖蒲）色",
+			"kanji": "菖蒲色",
+			"reading": "あやめいろ",
+			"romaji": "ayame-iro",
+			"munsell": "10P 6/10",
+			"hex": "#C57AB4",
+			"family": "purple"
+		},
+		{
+			"id": "botan-iro",
+			"jisName": "牡丹色",
+			"kanji": "牡丹色",
+			"reading": "ぼたんいろ",
+			"romaji": "botan-iro",
+			"munsell": "3RP 5/14",
+			"hex": "#C84896",
+			"family": "purple"
+		},
+		{
+			"id": "akamurasaki",
+			"jisName": "赤紫",
+			"kanji": "赤紫",
+			"reading": "あかむらさき",
+			"romaji": "akamurasaki",
+			"munsell": "5RP 5.5/13",
+			"hex": "#D85892",
+			"family": "purple"
+		},
+		{
+			"id": "shiro",
+			"jisName": "白",
+			"kanji": "白",
+			"reading": "しろ",
+			"romaji": "shiro",
+			"munsell": "N9.5",
+			"hex": "#F1F1F1",
+			"family": "neutral"
+		},
+		{
+			"id": "gofun-iro",
+			"jisName": "胡粉色",
+			"kanji": "胡粉色",
+			"reading": "ごふんいろ",
+			"romaji": "gofun-iro",
+			"munsell": "2.5Y 9.2/0.5",
+			"hex": "#EBE8E2",
+			"family": "neutral"
+		},
+		{
+			"id": "kinari-iro",
+			"jisName": "生成り色",
+			"kanji": "生成り色",
+			"reading": "きなりいろ",
+			"romaji": "kinari-iro",
+			"munsell": "10YR 9/1",
+			"hex": "#EBE2D5",
+			"family": "neutral"
+		},
+		{
+			"id": "zoge-iro",
+			"jisName": "象牙色",
+			"kanji": "象牙色",
+			"reading": "ぞうげいろ",
+			"romaji": "zōge-iro",
+			"munsell": "2.5Y 8.5/1.5",
+			"hex": "#DED5C0",
+			"family": "neutral"
+		},
+		{
+			"id": "ginnezu",
+			"jisName": "銀鼠",
+			"kanji": "銀鼠",
+			"reading": "ぎんねず",
+			"romaji": "ginnezu",
+			"munsell": "N6.5",
+			"hex": "#A0A0A0",
+			"family": "neutral"
+		},
+		{
+			"id": "chanezumi",
+			"jisName": "茶鼠",
+			"kanji": "茶鼠",
+			"reading": "ちゃねずみ",
+			"romaji": "chanezumi",
+			"munsell": "5YR 6/1",
+			"hex": "#9D918B",
+			"family": "neutral"
+		},
+		{
+			"id": "nezumi-iro",
+			"jisName": "鼠色",
+			"kanji": "鼠色",
+			"reading": "ねずみいろ",
+			"romaji": "nezumi-iro",
+			"munsell": "N5.5",
+			"hex": "#868686",
+			"family": "neutral"
+		},
+		{
+			"id": "rikyunezumi",
+			"jisName": "利休鼠",
+			"kanji": "利休鼠",
+			"reading": "りきゅうねずみ",
+			"romaji": "rikyūnezumi",
+			"munsell": "2.5G 5/1",
+			"hex": "#727C75",
+			"family": "neutral"
+		},
+		{
+			"id": "namari-iro",
+			"jisName": "鉛色",
+			"kanji": "鉛色",
+			"reading": "なまりいろ",
+			"romaji": "namari-iro",
+			"munsell": "2.5PB 5/1",
+			"hex": "#757A80",
+			"family": "neutral"
+		},
+		{
+			"id": "hai-iro",
+			"jisName": "灰色",
+			"kanji": "灰色",
+			"reading": "はいいろ",
+			"romaji": "hai-iro",
+			"munsell": "N5",
+			"hex": "#797979",
+			"family": "neutral"
+		},
+		{
+			"id": "susutake-iro",
+			"jisName": "すす（煤）竹色",
+			"kanji": "煤竹色",
+			"reading": "すすたけいろ",
+			"romaji": "susutake-iro",
+			"munsell": "5YR 3.5/1.5",
+			"hex": "#615048",
+			"family": "neutral"
+		},
+		{
+			"id": "kurocha",
+			"jisName": "黒茶",
+			"kanji": "黒茶",
+			"reading": "くろちゃ",
+			"romaji": "kurocha",
+			"munsell": "5YR 2/1.5",
+			"hex": "#3C2E28",
+			"family": "neutral"
+		},
+		{
+			"id": "sumi",
+			"jisName": "墨",
+			"kanji": "墨",
+			"reading": "すみ",
+			"romaji": "sumi",
+			"munsell": "N2",
+			"hex": "#313131",
+			"family": "neutral"
+		},
+		{
+			"id": "kuro",
+			"jisName": "黒",
+			"kanji": "黒",
+			"reading": "くろ",
+			"romaji": "kuro",
+			"munsell": "N1.5",
+			"hex": "#262626",
+			"family": "neutral"
+		},
+		{
+			"id": "tetsuguro",
+			"jisName": "鉄黒",
+			"kanji": "鉄黒",
+			"reading": "てつぐろ",
+			"romaji": "tetsuguro",
+			"munsell": "N1.5",
+			"hex": "#262626",
+			"family": "neutral"
+		},
+		{
+			"id": "kin-iro",
+			"jisName": "金色",
+			"kanji": "金色",
+			"reading": "きんいろ",
+			"romaji": "kin-iro",
+			"munsell": null,
+			"hex": "#C9A43B",
+			"family": "yellow",
+			"metallic": true
+		},
+		{
+			"id": "gin-iro",
+			"jisName": "銀色",
+			"kanji": "銀色",
+			"reading": "ぎんいろ",
+			"romaji": "gin-iro",
+			"munsell": null,
+			"hex": "#B4B4B4",
+			"family": "neutral",
+			"metallic": true
+		}
+	]
+}

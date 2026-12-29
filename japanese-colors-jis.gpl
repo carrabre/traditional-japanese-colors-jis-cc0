@@ -1,0 +1,151 @@
+GIMP Palette
+Name: Traditional Japanese colors (JIS Z 8102)
+Columns: 8
+# Names, readings and Munsell values: JIS Z 8102:2001. Hex: Prefectures Tea's conversion of the Munsell values with the RIT Munsell renotation data. Screen colors are approximations. Files CC0, prefecturestea.com/traditional-japanese-colors
+247 163 184	Toki-iro 鴇色 #F7A3B8
+206  72 123	Tsutsuji-iro 躑躅色 #CE487B
+245 221 223	Sakura-iro 桜色 #F5DDDF
+211  70 101	Bara-iro 薔薇色 #D34665
+226  85 110	Karakurenai 韓紅花 #E2556E
+255 137 144	Sango-iro 珊瑚色 #FF8990
+219 138 141	Kōbai-iro 紅梅色 #DB8A8D
+223 136 140	Momo-iro 桃色 #DF888C
+187  22  67	Beni-iro 紅色 #BB1643
+182  36  65	Beniaka 紅赤 #B62441
+171  53  66	Enji 臙脂 #AB3542
+149  73  76	Suō 蘇芳 #95494C
+159  32  56	Akane-iro 茜色 #9F2038
+188  26  51	Aka 赤 #BC1A33
+234  80  78	Shu-iro 朱色 #EA504E
+158  67  64	Benikaba-iro 紅樺色 #9E4340
+234  81  71	Benihi 紅緋 #EA5147
+207  78  64	Entan-iro 鉛丹色 #CF4E40
+111  55  51	Beniebicha 紅海老茶 #6F3733
+125  68  62	Tobi-iro 鳶色 #7D443E
+147  95  88	Azuki-iro 小豆色 #935F58
+136  60  52	Bengara-iro 弁柄色 #883C34
+108  57  52	Ebicha 海老茶 #6C3934
+231  86  48	Kin'aka 金赤 #E75630
+175  80  59	Akacha 赤茶 #AF503B
+144  54  41	Akasabi-iro 赤錆色 #903629
+233 111  66	Ōni 黄丹 #E96F42
+229  89  33	Akadaidai 赤橙 #E55921
+220  97  52	Kaki-iro 柿色 #DC6134
+183 118  98	Nikkei-iro 肉桂色 #B77662
+185  73  38	Kaba-iro 樺色 #B94926
+148  75  56	Renga-iro 煉瓦色 #944B38
+101  61  54	Sabi-iro 錆色 #653D36
+138  93  79	Hiwada-iro 桧皮色 #8A5D4F
+116  73  58	Kuri-iro 栗色 #74493A
+216 101  15	Kiaka 黄赤 #D8650F
+182 100  57	Taisha 代赭 #B66439
+180 121  85	Rakuda-iro 駱駝色 #B47955
+181 101  45	Kicha 黄茶 #B5652D
+240 190 153	Hada-iro 肌色 #F0BE99
+238 134  18	Daidai-iro 橙色 #EE8612
+134 102  84	Haicha 灰茶 #866654
+113  75  52	Cha-iro 茶色 #714B34
+ 88  67  56	Kogecha 焦茶 #584338
+249 169  99	Kōji-iro 柑子色 #F9A963
+218 162 116	Anzu-iro 杏色 #DAA274
+234 137   0	Mikan-iro 蜜柑色 #EA8900
+110  58   9	Kasshoku 褐色 #6E3A09
+165 110  52	Tsuchi-iro 土色 #A56E34
+214 164 110	Komugi-iro 小麦色 #D6A46E
+176 124  68	Kohaku-iro 琥珀色 #B07C44
+184 121   5	Kincha 金茶 #B87905
+243 192 110	Tamago-iro 卵色 #F3C06E
+247 173   0	Yamabuki-iro 山吹色 #F7AD00
+188 139  62	Ōdo-iro 黄土色 #BC8B3E
+135 119 100	Kuchiba-iro 朽葉色 #877764
+254 190   0	Himawari-iro 向日葵色 #FEBE00
+236 178   0	Ukon-iro 鬱金色 #ECB200
+198 186 160	Suna-iro 砂色 #C6BAA0
+201 170  98	Karashi-iro 芥子色 #C9AA62
+236 198   0	Ki-iro 黄色 #ECC600
+236 198   0	Tanpopo-iro 蒲公英色 #ECC600
+109  95  55	Uguisucha 鶯茶 #6D5F37
+237 215  41	Chūki 中黄 #EDD729
+231 215 113	Kariyasu-iro 刈安色 #E7D771
+213 204  86	Kihada-iro 黄檗色 #D5CC56
+113 110  79	Miru-iro 海松色 #716E4F
+192 193  76	Hiwa-iro 鶸色 #C0C14C
+110 112  67	Uguisu-iro 鶯色 #6E7043
+187 191 133	Matcha-iro 抹茶色 #BBBF85
+183 196   0	Kimidori 黄緑 #B7C400
+119 127  63	Koke-iro 苔色 #777F3F
+167 183  23	Wakakusa-iro 若草色 #A7B717
+148 171  41	Moegi 萌黄 #94AB29
+111 128  69	Kusa-iro 草色 #6F8045
+168 196 139	Wakaba-iro 若葉色 #A8C48B
+104 129  88	Matsuba-iro 松葉色 #688158
+189 222 196	Byakuroku 白緑 #BDDEC4
+ 46 183 110	Midori 緑 #2EB76E
+ 29 124  80	Tokiwa-iro 常磐色 #1D7C50
+ 86 131 106	Ryokushō-iro 緑青色 #56836A
+ 66 104  84	Chitosemidori 千歳緑 #426854
+  0  84  56	Fukamidori 深緑 #005438
+ 18  82  60	Moegi-iro 萌葱色 #12523C
+ 57 165 126	Wakatake-iro 若竹色 #39A57E
+117 172 150	Seiji-iro 青磁色 #75AC96
+113 172 158	Aotake-iro 青竹色 #71AC9E
+ 38  65  61	Tetsu-iro 鉄色 #26413D
+  0 146 151	Aomidori 青緑 #009297
+101 141 145	Sabiasagi 錆浅葱 #658D91
+114 154 159	Mizuasagi 水浅葱 #729A9F
+ 90 172 184	Shinbashi-iro 新橋色 #5AACB8
+  0 136 158	Asagi-iro 浅葱色 #00889E
+122 183 193	Byakugun 白群 #7AB7C1
+  0 106 127	Nando-iro 納戸色 #006A7F
+131 182 193	Kamenozoki 甕覗き #83B6C1
+159 208 222	Mizu-iro 水色 #9FD0DE
+ 88 112 123	Ainezu 藍鼠 #58707B
+137 195 221	Sora-iro 空色 #89C3DD
+  0 109 186	Ao 青 #006DBA
+ 35  75 106	Ai-iro 藍色 #234B6A
+ 29  51  71	Koiai 濃藍 #1D3347
+139 177 213	Wasurenagusa-iro 勿忘草色 #8BB1D5
+  2 127 196	Tsuyukusa-iro 露草色 #027FC4
+ 44 100 146	Hanada-iro 縹色 #2C6492
+ 55  72 100	Konjō 紺青 #374864
+ 31  81 158	Ruri-iro 瑠璃色 #1F519E
+ 40  70 126	Rurikon 瑠璃紺 #28467E
+ 48  59  88	Kon-iro 紺色 #303B58
+ 70  92 163	Kakitsubata-iro 杜若色 #465CA3
+ 54  59  81	Kachi-iro 勝色 #363B51
+ 63  76 157	Gunjō-iro 群青色 #3F4C9D
+ 36  37  54	Tetsukon 鉄紺 #242536
+105 103 158	Fujinando 藤納戸 #69679E
+ 81  68 166	Kikyō-iro 桔梗色 #5144A6
+ 60  48 119	Kon'ai 紺藍 #3C3077
+159 155 202	Fuji-iro 藤色 #9F9BCA
+150 139 204	Fujimurasaki 藤紫 #968BCC
+123  70 171	Aomurasaki 青紫 #7B46AB
+116  78 157	Sumire-iro 菫色 #744E9D
+102  91 118	Hatoba-iro 鳩羽色 #665B76
+119  77 155	Shōbu-iro 菖蒲色 #774D9B
+ 99  72 124	Edomurasaki 江戸紫 #63487C
+168  93 172	Murasaki 紫 #A85DAC
+120  83 123	Kodaimurasaki 古代紫 #78537B
+ 71  54  73	Nasukon 茄子紺 #473649
+ 64  40  66	Shikon 紫紺 #402842
+197 122 180	Ayame-iro 菖蒲色 #C57AB4
+200  72 150	Botan-iro 牡丹色 #C84896
+216  88 146	Akamurasaki 赤紫 #D85892
+241 241 241	Shiro 白 #F1F1F1
+235 232 226	Gofun-iro 胡粉色 #EBE8E2
+235 226 213	Kinari-iro 生成り色 #EBE2D5
+222 213 192	Zōge-iro 象牙色 #DED5C0
+160 160 160	Ginnezu 銀鼠 #A0A0A0
+157 145 139	Chanezumi 茶鼠 #9D918B
+134 134 134	Nezumi-iro 鼠色 #868686
+114 124 117	Rikyūnezumi 利休鼠 #727C75
+117 122 128	Namari-iro 鉛色 #757A80
+121 121 121	Hai-iro 灰色 #797979
+ 97  80  72	Susutake-iro 煤竹色 #615048
+ 60  46  40	Kurocha 黒茶 #3C2E28
+ 49  49  49	Sumi 墨 #313131
+ 38  38  38	Kuro 黒 #262626
+ 38  38  38	Tetsuguro 鉄黒 #262626
+201 164  59	Kin-iro 金色 #C9A43B
+180 180 180	Gin-iro 銀色 #B4B4B4
